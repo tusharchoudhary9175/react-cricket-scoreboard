@@ -105,36 +105,42 @@ function App(){
   return <div>
         <div className="container-fulid">
           <div className="row">
+            <div className="col-12"><h2 className="bg-success text-white fw-bold fs-2 text-center pt-1 pb-1">🏏 Live Cricket Scoreboard</h2></div>
+          </div>
+          <div className="row">
+          <div className="col-12"><p className="bg-success text-white fw-bold fs-2 text-center pt-1 pb-1">Track live scores, wickets, overs, and match statistics in real time.</p></div>
+          </div>
+          <div className="row bg-secondary">
             <div className="col-1">
-              <h5>  over:{over} ball:{ball} </h5>
+              <h5 className="mt-2 mb-2 text-white">  over:{over} ball:{ball} </h5>
               
             </div>
             <div className="col-11" >
-               <div className="row">
+               <div className="row bg-secondary">
                 <div className="col-6">
-                  <h5>run:{score} </h5>
-                  <button onClick={()=>{add0value(); addball();}} className='btn btn-primary' id='btn-id'>0</button>
-                  <button onClick={wide} className='btn btn-primary' id='btn-id'>wide</button>
-                  <button onClick={()=>{noball(); cancelball();}} className='btn btn-primary' id='btn-id'>no ball</button>
-                  <button onClick={()=>{add1value(); addball();}} className='btn btn-primary' id='btn-id'>+1</button>
-                  <button onClick={()=>{add2value(); addball();}} className='btn btn-primary' id='btn-id'>+2</button>
-                  <button onClick={()=>{add3value(); addball();}} className='btn btn-primary' id='btn-id'>+3</button>
-                  <button onClick={()=>{add4value(); addball();}} className='btn btn-primary' id='btn-id'>+4</button>
-                  <button onClick={()=>{add6value(); addball();}} className='btn btn-primary' id='btn-id'>+6</button>
+                  <h5 className="mt-2 mb-2 text-white text-white">run:{score} </h5>
+                  <button onClick={()=>{add0value(); addball();}} className='btn btn-info' id='btn-id'>0</button>
+                  <button onClick={wide} className='btn btn-info' id='btn-id'>wide</button>
+                  <button onClick={()=>{noball(); cancelball();}} className='btn btn-info' id='btn-id'>no ball</button>
+                  <button onClick={()=>{add1value(); addball();}} className='btn btn-info' id='btn-id'>+1</button>
+                  <button onClick={()=>{add2value(); addball();}} className='btn btn-info' id='btn-id'>+2</button>
+                  <button onClick={()=>{add3value(); addball();}} className='btn btn-info' id='btn-id'>+3</button>
+                  <button onClick={()=>{add4value(); addball();}} className='btn btn-info' id='btn-id'>+4</button>
+                  <button onClick={()=>{add6value(); addball();}} className='btn btn-info' id='btn-id'>+6</button>
                   <button onClick={sub1value} className='btn btn-danger' id='btn-id'>-1</button>
                   <button onClick={sub2value} className='btn btn-danger' id='btn-id'>-2</button>
                   <button onClick={sub4value} className='btn btn-danger' id='btn-id'>-4</button>
                   <button onClick={sub6value} className='btn btn-danger' id='btn-id'>-6</button> 
                 </div>
                 <div className="col-4">
-                  <h5>wicket:{wicket} </h5>
+                  <h5 className="mt-2 mb-2 text-white">wicket:{wicket} </h5>
                  
                   <button onClick={()=>{addwicket();addball();}} className="btn btn-warning btn-lg" id="btn-id">wicket</button>
                   <button onClick={subwicket} className="btn btn-warning btn-lg" id="btn-id">cancle wicket</button>
                 </div>
                 <div className="col-2">
                   <span>
-                    <h5> run rate:{runRate()} </h5>
+                    <h5 className="mt-2 mb-2 text-white"> run rate:{runRate()} </h5>
                   </span>
                   <span id="display">
                   
@@ -147,8 +153,8 @@ function App(){
           <div className="row">
             <div className="col-1"></div>
             <div className="col-10">
-              <p className="fw-bold fs-2">Instructions</p>
-              <ol>
+              <p className="fw-bold fs-2 bg-success text-white text-center mt-2">Instructions</p>
+              <ol className="bg-success text-white fs-4 pt-1 pb-1">
                 <li>Click +1, +2, +3, +4, +6 to add runs.</li>
                 <li>Click 0 for a dot ball (no run scored).</li>
                 <li>Click Wide to add 1 extra run without increasing the ball count.</li>
