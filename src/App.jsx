@@ -69,7 +69,7 @@ function App(){
     } if (ball < 6){
       setball(ball-1);
     } if (ball<=1 && over == 0){
-      setball(1);
+      setball(0);
     } if(ball<=0){
       setball(5);
       setover(over-1);
