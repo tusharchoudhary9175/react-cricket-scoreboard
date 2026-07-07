@@ -60,10 +60,7 @@ function App(){
     }
   }
   var cancelball=()=>{
-    if(ball<=1&&over==1){
-       setover(0);
-       setball(5);
-    }if (ball<=1 && over > 1){
+    if (ball<=1 && over > 1){
       setball(5);
       setball(over-1);
     } if (ball < 6){
